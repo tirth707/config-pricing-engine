@@ -1,0 +1,74 @@
+{
+  "currency": "INR",
+  "timezone": "Asia/Kolkata",
+  "discounts": [
+    {
+      "id": "FESTIVE_20",
+      "name": "Festive Ethnic Sale",
+      "type": "percentage",
+      "value": "20",
+      "priority": 1,
+      "exclusive": true,
+      "categories": ["saree", "lehenga"],
+      "min_subtotal": "3000",
+      "valid_from": "01/01/2026",
+      "valid_to": "31/12/2026"
+    },
+    {
+      "id": "KURTA_10",
+      "name": "Kurta Flat 10%",
+      "type": "percentage",
+      "value": "10",
+      "priority": 2,
+      "exclusive": false,
+      "categories": ["kurta"],
+      "min_subtotal": "500",
+      "valid_from": "01/01/2026",
+      "valid_to": "31/12/2026"
+    },
+    {
+      "id": "CART_FLAT_200",
+      "name": "Cart Flat 200 Off",
+      "type": "flat",
+      "value": "200",
+      "priority": 3,
+      "exclusive": false,
+      "categories": [],
+      "min_subtotal": "1500",
+      "valid_from": "01/01/2026",
+      "valid_to": "31/12/2026"
+    }
+  ],
+  "coupons": [
+    {
+      "code": "ETHNIC15",
+      "type": "percentage",
+      "value": "15",
+      "max_discount": "1000",
+      "min_subtotal": "1000",
+      "stackable_with_discounts": true,
+      "valid_from": "01/01/2026",
+      "valid_to": "31/12/2026"
+    },
+    {
+      "code": "FLAT500",
+      "type": "flat",
+      "value": "500",
+      "max_discount": "500",
+      "min_subtotal": "2500",
+      "stackable_with_discounts": false,
+      "valid_from": "01/01/2026",
+      "valid_to": "31/12/2026"
+    }
+  ],
+  "gst_slabs": [
+    {
+      "max_unit_price": "1000",
+      "rate": "5"
+    },
+    {
+      "max_unit_price": null,
+      "rate": "12"
+    }
+  ]
+}
